@@ -3,6 +3,7 @@
 
 # next.js
 /.next
+/.next/cache
 /out
 .next-dev*.log
 .next-prod*.log
@@ -27,6 +28,10 @@ pnpm-debug.log*
 
 # vercel
 .vercel
+/.vercel/output
+
+# cloudflare/wrangler
+/.wrangler
 
 # typescript
 *.tsbuildinfo
