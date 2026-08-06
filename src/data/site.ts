@@ -59,7 +59,7 @@ export const brand = {
   phones: ["+91 8087820050", "+91 8788675195"],
   whatsapp:
     "https://wa.me/918087820050?text=Hi%20Youngster%20Fitness%20Hub%2C%20I%20want%20to%20join%20the%20gym.",
-  email: "rishabmishra054@gmail.com"
+  email: "bhaveshvbhoir@gmail.com"
 };
 
 export const navItems: NavItem[] = [

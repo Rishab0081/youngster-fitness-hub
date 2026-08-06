@@ -95,7 +95,7 @@ export function ContactSection() {
           </motion.div>
 
           <motion.form
-            action="https://formsubmit.co/rishabmishra054@gmail.com"
+            action={`https://formsubmit.co/${brand.email}`}
             method="POST"
             className="rounded-[34px] border border-white/10 bg-white/[0.045] p-6 shadow-glass backdrop-blur-xl sm:p-8"
             variants={staggerContainer}
